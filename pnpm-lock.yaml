@@ -1,0 +1,75 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      fuse-native:
+        specifier: ^2.2.6
+        version: 2.2.6
+
+packages:
+
+  fuse-native@2.2.6:
+    resolution: {integrity: sha512-Y5wXd7vUsWWWIIHbjluv7jKZgPZaSVA5YWaW3I5fXIJfcGWL6IRUgoBUveQAq+D8cG9cCiGNahv9CeToccCXrw==}
+    hasBin: true
+
+  fuse-shared-library-darwin@1.1.3:
+    resolution: {integrity: sha512-4Q8gMxyMl1+gwHGpiYUoKKpi7xq8WcPo0TvJvjZzHMuCiszouu2GgEs6SJAqPB3LjfmEkl6kPV+2Oluczr0Nig==}
+
+  fuse-shared-library-linux-arm@1.0.0:
+    resolution: {integrity: sha512-Dj4ssxo1/MKGvOsVWRblSRu+o5F5OJTrVPDkjSyGDU2yKvVnIzQSwy1deiWA0qCcS/Q8iJMlZaCpCcZWSwvoug==}
+
+  fuse-shared-library-linux@1.0.1:
+    resolution: {integrity: sha512-07MQRSobrBKwW4D7oKm0gM2TwgvZWb+gC08JdiYDG4KBTncxk9ssqEDiDMKll8hpseZufsY2w1yc/feOu2DPmQ==}
+
+  fuse-shared-library@1.1.1:
+    resolution: {integrity: sha512-EfgTo/eS1euZFUe7x8KqyA40hV4DwP7kqp1VNZApu2nlPnJv8SanraBE3VXyX7ff41sxw7M0oWY7re3G3wnZVA==}
+
+  inherits@2.0.4:
+    resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
+
+  nanoresource@1.3.0:
+    resolution: {integrity: sha512-OI5dswqipmlYfyL3k/YMm7mbERlh4Bd1KuKdMHpeoVD1iVxqxaTMKleB4qaA2mbQZ6/zMNSxCXv9M9P/YbqTuQ==}
+
+  napi-macros@2.2.2:
+    resolution: {integrity: sha512-hmEVtAGYzVQpCKdbQea4skABsdXW4RUh5t5mJ2zzqowJS2OyXZTU1KhDVFhx+NlWZ4ap9mqR9TcDO3LTTttd+g==}
+
+  node-gyp-build@4.8.4:
+    resolution: {integrity: sha512-LA4ZjwlnUblHVgq0oBF3Jl/6h/Nvs5fzBLwdEF4nuxnFdsfajde4WfxtJr3CaiH+F6ewcIB/q4jQ4UzPyid+CQ==}
+    hasBin: true
+
+snapshots:
+
+  fuse-native@2.2.6:
+    dependencies:
+      fuse-shared-library: 1.1.1
+      nanoresource: 1.3.0
+      napi-macros: 2.2.2
+      node-gyp-build: 4.8.4
+
+  fuse-shared-library-darwin@1.1.3: {}
+
+  fuse-shared-library-linux-arm@1.0.0: {}
+
+  fuse-shared-library-linux@1.0.1: {}
+
+  fuse-shared-library@1.1.1:
+    dependencies:
+      fuse-shared-library-darwin: 1.1.3
+      fuse-shared-library-linux: 1.0.1
+      fuse-shared-library-linux-arm: 1.0.0
+
+  inherits@2.0.4: {}
+
+  nanoresource@1.3.0:
+    dependencies:
+      inherits: 2.0.4
+
+  napi-macros@2.2.2: {}
+
+  node-gyp-build@4.8.4: {}

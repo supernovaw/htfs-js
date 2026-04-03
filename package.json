@@ -1,0 +1,17 @@
+{
+  "name": "htfs-js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "GPL-3.0-only",
+  "packageManager": "pnpm@10.33.0",
+  "type": "module",
+  "dependencies": {
+    "fuse-native": "^2.2.6"
+  }
+}
